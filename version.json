@@ -1,7 +1,7 @@
 {
- "code": 5,
- "name": "1.4",
- "apk": "MiCuadrante-1.4.apk",
- "sha256": "8583e148b141afebfb40b38025c03a7996de2922e87209143da75ff867e23a10",
- "notes": "Sincroniza móvil y tablet: actívalo en Ajustes"
+ "code": 6,
+ "name": "1.5",
+ "apk": "MiCuadrante-1.5.apk",
+ "sha256": "2572c38cebb0cb2c3da991773b33bbdd5f1773fc3a377851611bc16cf75b00c3",
+ "notes": "Conecta la tablet escaneando un código QR, sin escribir nada"
 }
