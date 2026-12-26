@@ -1,7 +1,7 @@
 {
- "code": 19,
- "name": "1.2.7",
- "apk": "PeseiSuperstar-1.2.7-19.apk",
- "sha256": "b16918c5ef52ae664b313ca1d8aaf80a04956a81892463e2d1753abfc63f3ceb",
- "notes": "Pestaña Todos: mira quién está cada día, pide cambios y apúntalos desde ahí"
+ "code": 20,
+ "name": "1.2.8",
+ "apk": "PeseiSuperstar-1.2.8-20.apk",
+ "sha256": "45e2b18fb8267423f98e91d48360d855063ca132371c2bc88f14ec877a88abb7",
+ "notes": "Diseño nuevo, más claro y bonito, y fuera el botón de enviar mensaje"
 }
