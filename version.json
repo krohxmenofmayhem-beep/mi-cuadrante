@@ -1,7 +1,7 @@
 {
- "code": 10,
- "name": "1.9",
- "apk": "CuadrantePesei-1.9.apk",
- "sha256": "3f4214d75cf87f5d2b4c4a4f85039b88c568b9fd9fca674595e7c074acbd0b3c",
- "notes": "Nuevo apartado Sueldo: tu nómina según el convenio e inspector de nóminas"
+ "code": 11,
+ "name": "2.0",
+ "apk": "PeseiSuperstar-2.0.apk",
+ "sha256": "6255fa2c09200295576e77a877c6538568bc493fe7f9f23af9104246a454f723",
+ "notes": "La app pasa a llamarse PESEI SUPERSTAR: icono nuevo y diseño renovado"
 }
