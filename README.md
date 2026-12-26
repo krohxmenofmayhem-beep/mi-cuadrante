@@ -4,6 +4,6 @@ App para Android (8 o superior) para llevar la cuenta de turnos, retenes y horas
 
 Hace falta autorización: al abrirla, envía la solicitud a quien te haya pasado la app.
 
-**[Descargar la última versión](PeseiSuperstar-2.4-16.apk?raw=true)**. Ábrela en el móvil y acepta «instalar apps desconocidas». Las versiones siguientes avisan solas dentro de la app.
+**[Descargar la última versión](PeseiSuperstar-1.2.5-17.apk?raw=true)**. Ábrela en el móvil y acepta «instalar apps desconocidas». Las versiones siguientes avisan solas dentro de la app.
 
 `version.json` indica a la app cuál es la última versión: no lo cambies a mano.

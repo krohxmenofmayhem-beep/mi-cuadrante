@@ -1,7 +1,7 @@
 {
- "code": 16,
- "name": "2.4",
- "apk": "PeseiSuperstar-2.4-16.apk",
- "sha256": "50d663bd10df348e87a83c4e09456f83ae2d74ac72f0a470ade479c08e7499eb",
- "notes": "Elige cuántas horas extra cobras y cuántas descansas"
+ "code": 17,
+ "name": "1.2.5",
+ "apk": "PeseiSuperstar-1.2.5-17.apk",
+ "sha256": "bb28ac24ec4062e50ae9aa072afd3ef544e75f30a083d62d03e38613258659c1",
+ "notes": "Los días O cuentan también como retén de 24 h, igual que R y RO"
 }
