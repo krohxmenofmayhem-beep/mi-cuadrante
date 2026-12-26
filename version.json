@@ -1,20 +1,23 @@
 {
- "code": 21,
- "name": "1.2.9",
- "apk": "PeseiSuperstar-1.2.9-21.apk",
- "sha256": "ed3281540f8c566425678dd9dd53f27bf63beabba67ee2df756acb7677289911",
- "notes": "Informe de cambios en cada versión, política de privacidad y ajustes más ordenados",
+ "code": 22,
+ "name": "1.2.10",
+ "apk": "PeseiSuperstar-1.2.10-22.apk",
+ "sha256": "a629e700028ab7dd570d099fbddcf98e4a25561abdc2936f9a38847497d963aa",
+ "notes": "Widget con tu turno de hoy y de mañana, acceso desde la app e interfaz más sencilla",
  "log": {
   "nuevo": [
-   "Informe de cambios: después de cada actualización verás qué ha cambiado, y se acepta para continuar.",
-   "Política de privacidad, siempre disponible en Ajustes.",
-   "Historial con los cambios de todas las versiones, en Ajustes."
+   "Widget para la pantalla de inicio con tu turno de hoy y de mañana. Se añade desde Ajustes.",
+   "Pedir acceso es más fácil: escribes tus siglas y el administrador te autoriza desde su app.",
+   "Aviso si llevas más de 30 días sin guardar una copia y no sincronizas."
   ],
   "mejora": [
-   "El aviso de actualización enseña los cambios antes de instalar.",
-   "Ajustes más ordenado, con los precios plegados.",
-   "Transiciones más suaves entre pantallas."
+   "Menú más corto: el año está dentro de «Mes», y «Sueldo» pasa a llamarse «Nómina».",
+   "Ajustes ordenado por apartados.",
+   "Las tablas largas se pliegan, y la app recuerda cuáles dejas abiertas.",
+   "Al actualizar solo se enseñan los cambios de la última versión."
   ],
-  "corr": []
+  "corr": [
+   "Al entrar como administrador, una ventana abierta podía cerrarse sola."
+  ]
  }
 }
