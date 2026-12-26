@@ -1,7 +1,7 @@
 {
- "code": 13,
- "name": "2.1",
- "apk": "PeseiSuperstar-2.1-13.apk",
- "sha256": "2dc8b914df18ad63ad0fbf49a52df090e22c98090a93d6ad2ddc5f3a8678c909",
- "notes": "La nómina se cierra el día 21, y los cuadrantes y nóminas de otros años quedan guardados para revisarlos"
+ "code": 14,
+ "name": "2.2",
+ "apk": "PeseiSuperstar-2.2-14.apk",
+ "sha256": "cc1a050a740d425ce684c3d197b3c9acba5d4988c7c794e8ae48b52f710c6b83",
+ "notes": "La paga extra va en su propia nómina y se revisa aparte"
 }
