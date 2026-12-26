@@ -1,7 +1,7 @@
 {
- "code": 4,
- "name": "1.3",
- "apk": "MiCuadrante-1.3.apk",
- "sha256": "40a22fdadccfc981f21395652a54f908006cd40377b4a5e96d043d76cca71438",
- "notes": "Avisos de versión nueva y mejoras"
+ "code": 5,
+ "name": "1.4",
+ "apk": "MiCuadrante-1.4.apk",
+ "sha256": "8583e148b141afebfb40b38025c03a7996de2922e87209143da75ff867e23a10",
+ "notes": "Sincroniza móvil y tablet: actívalo en Ajustes"
 }
