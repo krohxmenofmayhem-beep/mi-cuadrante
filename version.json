@@ -1,7 +1,7 @@
 {
- "code": 18,
- "name": "1.2.6",
- "apk": "PeseiSuperstar-1.2.6-18.apk",
- "sha256": "4d051c3c6485c11be50cbb96a4801fb95942605ae670cc70713b83c9d311bb8a",
- "notes": "En verano, sin oficinas, las M y N cuentan además 12 h de retén"
+ "code": 19,
+ "name": "1.2.7",
+ "apk": "PeseiSuperstar-1.2.7-19.apk",
+ "sha256": "b16918c5ef52ae664b313ca1d8aaf80a04956a81892463e2d1753abfc63f3ceb",
+ "notes": "Pestaña Todos: mira quién está cada día, pide cambios y apúntalos desde ahí"
 }
