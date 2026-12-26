@@ -1,7 +1,20 @@
 {
- "code": 20,
- "name": "1.2.8",
- "apk": "PeseiSuperstar-1.2.8-20.apk",
- "sha256": "45e2b18fb8267423f98e91d48360d855063ca132371c2bc88f14ec877a88abb7",
- "notes": "Diseño nuevo, más claro y bonito, y fuera el botón de enviar mensaje"
+ "code": 21,
+ "name": "1.2.9",
+ "apk": "PeseiSuperstar-1.2.9-21.apk",
+ "sha256": "ed3281540f8c566425678dd9dd53f27bf63beabba67ee2df756acb7677289911",
+ "notes": "Informe de cambios en cada versión, política de privacidad y ajustes más ordenados",
+ "log": {
+  "nuevo": [
+   "Informe de cambios: después de cada actualización verás qué ha cambiado, y se acepta para continuar.",
+   "Política de privacidad, siempre disponible en Ajustes.",
+   "Historial con los cambios de todas las versiones, en Ajustes."
+  ],
+  "mejora": [
+   "El aviso de actualización enseña los cambios antes de instalar.",
+   "Ajustes más ordenado, con los precios plegados.",
+   "Transiciones más suaves entre pantallas."
+  ],
+  "corr": []
+ }
 }
