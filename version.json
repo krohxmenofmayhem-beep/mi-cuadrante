@@ -1,7 +1,7 @@
 {
- "code": 14,
- "name": "2.2",
- "apk": "PeseiSuperstar-2.2-14.apk",
- "sha256": "cc1a050a740d425ce684c3d197b3c9acba5d4988c7c794e8ae48b52f710c6b83",
- "notes": "La paga extra va en su propia nómina y se revisa aparte"
+ "code": 15,
+ "name": "2.3",
+ "apk": "PeseiSuperstar-2.3-15.apk",
+ "sha256": "f96293658cc3950be5781fb2435f447a4eed3e1c3036e45549050dcaf7a5abdc",
+ "notes": "Días que debes y que te deben, y horas extra para descansar"
 }
