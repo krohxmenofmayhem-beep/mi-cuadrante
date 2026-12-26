@@ -1,7 +1,7 @@
 {
- "code": 7,
- "name": "1.6",
- "apk": "CuadrantePesei-1.6.apk",
- "sha256": "57539f2399101c4b188165cba58b30e2c430038fc200b385185f20c5d07c7ee6",
- "notes": "La app pasa a llamarse Cuadrante Pesei"
+ "code": 8,
+ "name": "1.7",
+ "apk": "CuadrantePesei-1.7.apk",
+ "sha256": "6ab90cec2e49066ae95ce4704fb7655c1197b5d0f6ac2c992e5fec1d27a11e15",
+ "notes": "Ahora hace falta autorización para usar la app. Tus datos se conservan"
 }
