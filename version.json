@@ -1,7 +1,7 @@
 {
- "code": 12,
- "name": "2.0",
- "apk": "PeseiSuperstar-2.0-12.apk",
- "sha256": "0115d412c02650fd82e5dd46cf662c6a30639c133ee11dd5bce29301fc7e1ba1",
- "notes": "PESEI SUPERSTAR by AHMO: icono nuevo y diseño renovado"
+ "code": 13,
+ "name": "2.1",
+ "apk": "PeseiSuperstar-2.1-13.apk",
+ "sha256": "2dc8b914df18ad63ad0fbf49a52df090e22c98090a93d6ad2ddc5f3a8678c909",
+ "notes": "La nómina se cierra el día 21, y los cuadrantes y nóminas de otros años quedan guardados para revisarlos"
 }
