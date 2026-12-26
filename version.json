@@ -1,7 +1,7 @@
 {
- "code": 8,
- "name": "1.7",
- "apk": "CuadrantePesei-1.7.apk",
- "sha256": "6ab90cec2e49066ae95ce4704fb7655c1197b5d0f6ac2c992e5fec1d27a11e15",
- "notes": "Ahora hace falta autorización para usar la app. Tus datos se conservan"
+ "code": 9,
+ "name": "1.8",
+ "apk": "CuadrantePesei-1.8.apk",
+ "sha256": "34d8a2d00586809cda0658ef9d3b50cd911f3729f807bfe708e2cc1959f45fb3",
+ "notes": "Colores más claros, festivos en rojo y cambios de turno bien marcados"
 }
