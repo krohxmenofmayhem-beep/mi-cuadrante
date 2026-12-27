@@ -1,19 +1,17 @@
 {
- "code": 24,
- "name": "1.4.0",
- "apk": "PeseiSuperstar-1.4.0-24.apk",
- "sha256": "25829504d5297f29d3157a703f2f030210b015994adef8a4db28190473e16068",
- "notes": "Bajas médicas y seguro médico en la nómina, y letra nueva",
+ "code": 25,
+ "name": "1.4.1",
+ "apk": "PeseiSuperstar-1.4.1-25.apk",
+ "sha256": "d674b811596d165730c5ea65be77808169039b91de8211ff4df162c2c870df3a",
+ "notes": "Horas extra festivas en los días que libras o tienes retén",
  "log": {
   "nuevo": [
-   "Bajas médicas: marca los días en el calendario o en Nómina, y se recalculan el mes y las pagas extra. En el recuento ves las horas del cuadrante y las que has hecho con la baja."
+   "Al apuntar horas extra en un día con retén R, puedes elegir qué retén das y se descuenta solo.",
+   "Si vas de horas teniendo RI, se suman también los 40 € de la activación."
   ],
-  "mejora": [
-   "Letra nueva en toda la app, más moderna y fácil de leer. Se ve igual en todos los móviles.",
-   "Pantallas con menos texto y manual más corto y al día."
-  ],
+  "mejora": [],
   "corr": [
-   "Seguro médico pagado con parte del salario base: el inspector de nóminas ya lo reconoce y no dice que falte salario base. También puedes ponerlo en Mi puesto."
+   "Horas extra festivas: cuenta como festiva cualquier hora extra en un día que libras o solo tienes retén, no solo en domingos y días en rojo. Lo que ya tenías apuntado se recalcula solo."
   ]
  }
 }
