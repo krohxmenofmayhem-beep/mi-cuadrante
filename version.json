@@ -1,25 +1,19 @@
 {
- "code": 23,
- "name": "1.3.0",
- "apk": "PeseiSuperstar-1.3.0-23.apk",
- "sha256": "41987b8797587c529ff2f85d086b525f31f0125bd73bff37c7747902da09fcaf",
- "notes": "Modo noche, manual de uso, tablas salariales, sugerencias y festivos de Navidad",
+ "code": 24,
+ "name": "1.4.0",
+ "apk": "PeseiSuperstar-1.4.0-24.apk",
+ "sha256": "25829504d5297f29d3157a703f2f030210b015994adef8a4db28190473e16068",
+ "notes": "Bajas médicas y seguro médico en la nómina, y letra nueva",
  "log": {
   "nuevo": [
-   "Festivos de Navidad (24, 25 y 31 de diciembre, 1, 6 y 7 de enero): llevan una estrella en el calendario. Si trabajas, los 50 € del convenio se suman también al total del mes y del año, no solo a la nómina.",
-   "Modo día y modo noche: elige el que menos te canse la vista en Ajustes, o déjalo como tenga el móvil.",
-   "Manual de uso en Ajustes, con los pasos para hacer cada cosa.",
-   "Tablas salariales del convenio en Ajustes: desliza para ver las de otro año.",
-   "Sugerir un cambio, en Ajustes: tu idea le llega al administrador."
+   "Bajas médicas: marca los días en el calendario o en Nómina, y se recalculan el mes y las pagas extra. En el recuento ves las horas del cuadrante y las que has hecho con la baja."
   ],
   "mejora": [
-   "R, O y RO son el mismo retén: su dinero sale junto, en una sola línea, y tienen un solo precio en Ajustes.",
-   "Las horas trabajadas y las de retén salen en bloques separados, en el mes y en el año.",
-   "Al cargar un cuadrante corregido, lo que has apuntado se mantiene encima, y te avisa si el nuevo ya trae tu cambio.",
-   "Ajustes en la interfaz."
+   "Letra nueva en toda la app, más moderna y fácil de leer. Se ve igual en todos los móviles.",
+   "Pantallas con menos texto y manual más corto y al día."
   ],
   "corr": [
-   "Si descansas el turno entero de un festivo de Navidad, ya no cuenta como trabajado."
+   "Seguro médico pagado con parte del salario base: el inspector de nóminas ya lo reconoce y no dice que falte salario base. También puedes ponerlo en Mi puesto."
   ]
  }
 }
