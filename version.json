@@ -1,17 +1,17 @@
 {
- "code": 25,
- "name": "1.4.1",
- "apk": "PeseiSuperstar-1.4.1-25.apk",
- "sha256": "d674b811596d165730c5ea65be77808169039b91de8211ff4df162c2c870df3a",
- "notes": "Horas extra festivas en los días que libras o tienes retén",
+ "code": 26,
+ "name": "1.4.2",
+ "apk": "PeseiSuperstar-1.4.2-26.apk",
+ "sha256": "7c1876982a66956ef5412885d562ccff3928ccb2ce29658685bc64bf779b229c",
+ "notes": "Retenes por horas y quitar los que no haces",
  "log": {
   "nuevo": [
-   "Al apuntar horas extra en un día con retén R, puedes elegir qué retén das y se descuenta solo.",
-   "Si vas de horas teniendo RI, se suman también los 40 € de la activación."
+   "Quitar retenes: toca el día, entra en Poner o quitar retén y pulsa Quitar. Vale para los del cuadrante y para los apuntados, y los del cuadrante se pueden volver a poner.",
+   "Al apuntar un retén, pon de qué hora a qué hora y la app calcula las horas."
   ],
   "mejora": [],
   "corr": [
-   "Horas extra festivas: cuenta como festiva cualquier hora extra en un día que libras o solo tienes retén, no solo en domingos y días en rojo. Lo que ya tenías apuntado se recalcula solo."
+   "Los retenes ya no tienen precio festivo: valen lo mismo todos los días. Solo las horas extra tienen precio festivo."
   ]
  }
 }
