@@ -1,11 +1,13 @@
 {
- "code": 53,
- "name": "1.7.1",
- "apk": "PeseiSuperstar-1.7.1-53.apk",
- "sha256": "eb4d7c172f6a2d149c1c86a18718e6185de633f77ce5be35b2db17819a82d493",
- "notes": "Mi PCI, nóminas guardadas y atrasos",
+ "code": 54,
+ "name": "1.7.2",
+ "apk": "PeseiSuperstar-1.7.2-54.apk",
+ "sha256": "bb6ee40022b6a4ad10bde3aa6943e6fdcaf7de3e40d8db12a9cae46729a01685",
+ "notes": "El cuadrante ya viene en la app, y convenio con buscador",
  "log": {
   "nuevo": [
+   "El cuadrante ya viene en la app: no tienes que cargar el PDF. Va cifrado y solo se abre a quien tiene acceso.",
+   "Convenio completo con buscador, en Ajustes: escribe lo que buscas y te lleva al punto.",
    "Me han activado: apunta las horas y los kilómetros en cualquier retén. El retén no se pierde.",
    "Horas extra con turno (mañana o noche) y kilómetros. Salen en naranja en el calendario y en el widget.",
    "Falto con justificante: el día queda con una J y cuenta como trabajado.",
@@ -16,6 +18,7 @@
    "Mi PCI: tus cuentas de días y horas, notas, cuadrantes por horas y una ruleta para sortear rondas."
   ],
   "mejora": [
+   "Manual nuevo: ordenado por lo que quieres hacer.",
    "Al añadir horas extra puedes marcar si son festivas o normales.",
    "Pantallas más cortas: menos texto y los apartados juntos.",
    "En la nómina ves primero lo que no cuadra.",
