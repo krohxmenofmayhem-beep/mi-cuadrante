@@ -1,17 +1,30 @@
 {
- "code": 26,
- "name": "1.4.2",
- "apk": "PeseiSuperstar-1.4.2-26.apk",
- "sha256": "7c1876982a66956ef5412885d562ccff3928ccb2ce29658685bc64bf779b229c",
- "notes": "Retenes por horas y quitar los que no haces",
+ "code": 53,
+ "name": "1.7.1",
+ "apk": "PeseiSuperstar-1.7.1-53.apk",
+ "sha256": "eb4d7c172f6a2d149c1c86a18718e6185de633f77ce5be35b2db17819a82d493",
+ "notes": "Mi PCI, nóminas guardadas y atrasos",
  "log": {
   "nuevo": [
-   "Quitar retenes: toca el día, entra en Poner o quitar retén y pulsa Quitar. Vale para los del cuadrante y para los apuntados, y los del cuadrante se pueden volver a poner.",
-   "Al apuntar un retén, pon de qué hora a qué hora y la app calcula las horas."
+   "Me han activado: apunta las horas y los kilómetros en cualquier retén. El retén no se pierde.",
+   "Horas extra con turno (mañana o noche) y kilómetros. Salen en naranja en el calendario y en el widget.",
+   "Falto con justificante: el día queda con una J y cuenta como trabajado.",
+   "Mis nóminas guardadas, mes a mes, con el total del año y lo que te deben.",
+   "Atrasos: si te pagan o te quitan algo de otra nómina, la app te dice de qué mes es y si queda normalizado.",
+   "Marca cada nómina con C, correcta, o NC, no correcta.",
+   "Tus próximas subidas: trienio, categoría y convenio, desde el día en que entraste.",
+   "Mi PCI: tus cuentas de días y horas, notas, cuadrantes por horas y una ruleta para sortear rondas."
   ],
-  "mejora": [],
+  "mejora": [
+   "Al añadir horas extra puedes marcar si son festivas o normales.",
+   "Pantallas más cortas: menos texto y los apartados juntos.",
+   "En la nómina ves primero lo que no cuadra.",
+   "Si apuntas dos veces lo mismo, la app te pregunta.",
+   "Al tocar un día puedes quitar un apunte o volver al turno del cuadrante con un toque."
+  ],
   "corr": [
-   "Los retenes ya no tienen precio festivo: valen lo mismo todos los días. Solo las horas extra tienen precio festivo."
+   "Cambio de turno: si te lo hacen, quedas libre también en las horas y en el widget.",
+   "El widget pone lo que haces ese día en vez de Cambio."
   ]
  }
 }
