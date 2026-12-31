@@ -1,19 +1,28 @@
 {
- "code": 57,
- "name": "1.7.5",
- "apk": "PeseiSuperstar-1.7.5-57.apk",
- "sha256": "a684bcd9f55f40f99e07aaea5f6a9c7d01e5559b42a2e99f218e562554cde6e0",
- "notes": "Horas de turno entre compañeros, justificante por horas y aviso si coinciden dos retenes",
+ "code": 58,
+ "name": "1.7.6",
+ "apk": "PeseiSuperstar-1.7.6-58.apk",
+ "sha256": "0de7d271edc7042248a6cdf9f5a794092ef0ed7ee0c8f13c8feaaa5cce81300b",
+ "notes": "Todo más ordenado y nóminas más exactas",
  "log": {
   "nuevo": [
-   "Un compañero te hace unas horas del turno: apúntalas en Más opciones. En Mi PCI, en Cuentas, ves las horas que os debéis.",
-   "Falto con justificante: ahora también solo unas horas."
+   "Nóminas, en orden: arriba lo que cobras y su desglose, después tus nóminas cargadas y al final tu sueldo.",
+   "Nóminas: al cargar una, ves tu nómina entera en su mes, con cada concepto, los porcentajes de los descuentos y lo que llega al banco.",
+   "Nóminas: un solo botón para cargarlas todas, las del mes y las pagas extra. La app ve cuál es y la guarda en su sitio.",
+   "Nóminas: al cargar el PDF se comprueban los descuentos, con tu IRPF y tus cotizaciones."
   ],
   "mejora": [
-   "Al añadir un retén, la app propone las horas que tienes libres. Si coincide con otro retén, un RI o tu turno, te avisa; si lo guardas, se suman los dos."
+   "Horas con compañeros: una sola cuenta por persona. Si te hacen un turno, debes 12 h; si le haces 4, quedan 8.",
+   "Nóminas y Cuentas se abren mucho más rápido, y lo apuntado va plegado por meses.",
+   "Calendario: las horas extra dicen si son festivas o normales, por ejemplo +14 HF o +4 HN; los retenes por horas salen como +4 R o +6 RI, y ya no sale la leyenda de los colores.",
+   "Mes, Mi PCI y Ajustes, con cada cosa en su sitio y menos texto.",
+   "Nóminas: avisa si te han pagado con la tabla de 2025, y el neto se calcula igual que en la nómina.",
+   "Pagas extra: te dice cuántos días te han descontado, y en la de Navidad cuentan las bajas de todo el año."
   ],
   "corr": [
-   "El aviso de fichar la entrada ya no se quita a media mañana: sigue hasta que pulses Hecho o llegue la salida."
+   "Nóminas: un mes podía salir como Normalizada sin tener cargada la nómina siguiente. Ya solo sale cuando de verdad está arreglado.",
+   "Nóminas: algunas pagas extra se guardaban como la nómina del mes. Ahora van a su sitio, también las que ya tenías.",
+   "Nóminas: las horas festivas ya no se confunden con los festivos de Navidad, ni la activación con el retén. Lo que te pagan y no tienes apuntado ya no sale como cobrado de más."
   ]
  }
 }
