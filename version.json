@@ -1,19 +1,19 @@
 {
- "code": 56,
- "name": "1.7.4",
- "apk": "PeseiSuperstar-1.7.4-56.apk",
- "sha256": "75836686c2358a65fd6717ba4a83d1a1df5817eb00bfbc8929cb49bd382ea350",
- "notes": "Oficina, dar retenes por horas y recordatorio de fichar",
+ "code": 57,
+ "name": "1.7.5",
+ "apk": "PeseiSuperstar-1.7.5-57.apk",
+ "sha256": "a684bcd9f55f40f99e07aaea5f6a9c7d01e5559b42a2e99f218e562554cde6e0",
+ "notes": "Horas de turno entre compañeros, justificante por horas y aviso si coinciden dos retenes",
  "log": {
   "nuevo": [
-   "Oficina: toca un día y apunta si has ido de O o de RO, con retén o sin él. También puedes quitarla.",
-   "Dar el retén, entero o por horas: toca el día, elige cuánto das y quién te lo hace. Puedes repartirlo entre varios compañeros.",
-   "Los días que trabajas, al abrir la app te recuerda fichar. Pulsa Hecho y se quita.",
-   "Marca el día que vas al reconocimiento o a las pruebas físicas. Queda en el calendario y en tus apuntes."
+   "Un compañero te hace unas horas del turno: apúntalas en Más opciones. En Mi PCI, en Cuentas, ves las horas que os debéis.",
+   "Falto con justificante: ahora también solo unas horas."
   ],
   "mejora": [
-   "Al tocar un día salen menos botones: lo que se usa poco está en Más opciones."
+   "Al añadir un retén, la app propone las horas que tienes libres. Si coincide con otro retén, un RI o tu turno, te avisa; si lo guardas, se suman los dos."
   ],
-  "corr": []
+  "corr": [
+   "El aviso de fichar la entrada ya no se quita a media mañana: sigue hasta que pulses Hecho o llegue la salida."
+  ]
  }
 }
