@@ -1,33 +1,20 @@
 {
- "code": 54,
- "name": "1.7.2",
- "apk": "PeseiSuperstar-1.7.2-54.apk",
- "sha256": "bb6ee40022b6a4ad10bde3aa6943e6fdcaf7de3e40d8db12a9cae46729a01685",
- "notes": "El cuadrante ya viene en la app, y convenio con buscador",
+ "code": 55,
+ "name": "1.7.3",
+ "apk": "PeseiSuperstar-1.7.3-55.apk",
+ "sha256": "5f457d142b7a3aebdf9a6e2f34e63ea6a4031d37739aba990d3bd71775dc038b",
+ "notes": "Aspecto nuevo, temas y retenes contados como en la nómina",
  "log": {
   "nuevo": [
-   "El cuadrante ya viene en la app: no tienes que cargar el PDF. Va cifrado y solo se abre a quien tiene acceso.",
-   "Convenio completo con buscador, en Ajustes: escribe lo que buscas y te lleva al punto.",
-   "Me han activado: apunta las horas y los kilómetros en cualquier retén. El retén no se pierde.",
-   "Horas extra con turno (mañana o noche) y kilómetros. Salen en naranja en el calendario y en el widget.",
-   "Falto con justificante: el día queda con una J y cuenta como trabajado.",
-   "Mis nóminas guardadas, mes a mes, con el total del año y lo que te deben.",
-   "Atrasos: si te pagan o te quitan algo de otra nómina, la app te dice de qué mes es y si queda normalizado.",
-   "Marca cada nómina con C, correcta, o NC, no correcta.",
-   "Tus próximas subidas: trienio, categoría y convenio, desde el día en que entraste.",
-   "Mi PCI: tus cuentas de días y horas, notas, cuadrantes por horas y una ruleta para sortear rondas."
+   "Aspecto nuevo, Bomberos: laca de camión, cinta reflectante, acero y carbono, de día y de noche. En Ajustes, en Tema, puedes volver al Clásico. El widget cambia también."
   ],
   "mejora": [
-   "Manual nuevo: ordenado por lo que quieres hacer.",
-   "Al añadir horas extra puedes marcar si son festivas o normales.",
-   "Pantallas más cortas: menos texto y los apartados juntos.",
-   "En la nómina ves primero lo que no cuadra.",
-   "Si apuntas dos veces lo mismo, la app te pregunta.",
-   "Al tocar un día puedes quitar un apunte o volver al turno del cuadrante con un toque."
+   "La pestaña Nómina se llama ahora Nóminas: ahí consultas también las de meses anteriores.",
+   "Los retenes R se cuentan de 8 en 8 horas, como en la nómina: un día de 24 h son 3 retenes. El dinero no cambia.",
+   "En Año, arriba, tienes los retenes que has hecho, sus horas y las horas de RI.",
+   "En el calendario, cuando tienes turno y también retén, el retén sale debajo del turno.",
+   "En Ajustes se explica que lo que apuntas y tus nóminas son privados: nadie más puede verlo, ni siquiera el administrador."
   ],
-  "corr": [
-   "Cambio de turno: si te lo hacen, quedas libre también en las horas y en el widget.",
-   "El widget pone lo que haces ese día en vez de Cambio."
-  ]
+  "corr": []
  }
 }
