@@ -1,19 +1,18 @@
 {
- "code": 55,
- "name": "1.7.3",
- "apk": "PeseiSuperstar-1.7.3-55.apk",
- "sha256": "5f457d142b7a3aebdf9a6e2f34e63ea6a4031d37739aba990d3bd71775dc038b",
- "notes": "Aspecto nuevo, temas y retenes contados como en la nómina",
+ "code": 56,
+ "name": "1.7.4",
+ "apk": "PeseiSuperstar-1.7.4-56.apk",
+ "sha256": "75836686c2358a65fd6717ba4a83d1a1df5817eb00bfbc8929cb49bd382ea350",
+ "notes": "Oficina, dar retenes por horas y recordatorio de fichar",
  "log": {
   "nuevo": [
-   "Aspecto nuevo, Bomberos: laca de camión, cinta reflectante, acero y carbono, de día y de noche. En Ajustes, en Tema, puedes volver al Clásico. El widget cambia también."
+   "Oficina: toca un día y apunta si has ido de O o de RO, con retén o sin él. También puedes quitarla.",
+   "Dar el retén, entero o por horas: toca el día, elige cuánto das y quién te lo hace. Puedes repartirlo entre varios compañeros.",
+   "Los días que trabajas, al abrir la app te recuerda fichar. Pulsa Hecho y se quita.",
+   "Marca el día que vas al reconocimiento o a las pruebas físicas. Queda en el calendario y en tus apuntes."
   ],
   "mejora": [
-   "La pestaña Nómina se llama ahora Nóminas: ahí consultas también las de meses anteriores.",
-   "Los retenes R se cuentan de 8 en 8 horas, como en la nómina: un día de 24 h son 3 retenes. El dinero no cambia.",
-   "En Año, arriba, tienes los retenes que has hecho, sus horas y las horas de RI.",
-   "En el calendario, cuando tienes turno y también retén, el retén sale debajo del turno.",
-   "En Ajustes se explica que lo que apuntas y tus nóminas son privados: nadie más puede verlo, ni siquiera el administrador."
+   "Al tocar un día salen menos botones: lo que se usa poco está en Más opciones."
   ],
   "corr": []
  }
