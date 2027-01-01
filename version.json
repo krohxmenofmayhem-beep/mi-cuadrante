@@ -1,21 +1,15 @@
 {
- "code": 62,
- "name": "1.7.7",
- "apk": "PeseiSuperstar-1.7.7-62.apk",
- "sha256": "0abd044364432916af13fa367515d43869cb0dca028f03e226dd4b07fd2aa915",
- "notes": "Calendario más claro y estimación de lo que te llega al banco",
+ "code": 63,
+ "name": "1.7.8",
+ "apk": "PeseiSuperstar-1.7.8-63.apk",
+ "sha256": "9b88f6aaae51a213fdc52a8d7b48c7e9ddc0aa13f51fe4afc509e45ac56afae4",
+ "notes": "Gimnasio mes a mes",
  "log": {
   "nuevo": [
-   "Calendario: RM y RN van en azul, como la RI. RM pinta la mitad de abajo y RN la de arriba.",
-   "Reiniciar el mes: borra lo apuntado y lo deja como en el cuadrante. Está al final de la pantalla Mes y pide confirmación."
+   "Nóminas, Gimnasio: guarda tu cuota, marca los meses que pagas y ves lo que te toca. Al cargar la nómina de junio o la de diciembre, la app comprueba que cuadra."
   ],
   "mejora": [
-   "Calendario: pulsa el nombre del mes para elegir cuál quieres ver.",
-   "Calendario: todos los días tienen el mismo tamaño.",
-   "Estimación de la nómina: primero lo que te llega al banco y después el bruto, con los descuentos de tu última nómina cargada. En el mes, las extras y los retenes también dicen su neto.",
-   "Horas del mes y del año: las oficinas, O y RO, van juntas en una sola línea.",
-   "Widget: con el tema Bomberos, el fondo es de fibra de carbono.",
-   "Privacidad: nadie ve tus horas, tus nóminas ni tus notas. Con tus siglas, al administrador solo le llega qué versión de la app tienes, para poder avisarte si te falta una actualización y que todo te funcione mejor."
+   "La app ocupa menos y repite menos cosas en las pantallas."
   ],
   "corr": []
  }
