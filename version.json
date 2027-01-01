@@ -1,28 +1,22 @@
 {
- "code": 58,
- "name": "1.7.6",
- "apk": "PeseiSuperstar-1.7.6-58.apk",
- "sha256": "0de7d271edc7042248a6cdf9f5a794092ef0ed7ee0c8f13c8feaaa5cce81300b",
- "notes": "Todo más ordenado y nóminas más exactas",
+ "code": 62,
+ "name": "1.7.7",
+ "apk": "PeseiSuperstar-1.7.7-62.apk",
+ "sha256": "0abd044364432916af13fa367515d43869cb0dca028f03e226dd4b07fd2aa915",
+ "notes": "Calendario más claro y estimación de lo que te llega al banco",
  "log": {
   "nuevo": [
-   "Nóminas, en orden: arriba lo que cobras y su desglose, después tus nóminas cargadas y al final tu sueldo.",
-   "Nóminas: al cargar una, ves tu nómina entera en su mes, con cada concepto, los porcentajes de los descuentos y lo que llega al banco.",
-   "Nóminas: un solo botón para cargarlas todas, las del mes y las pagas extra. La app ve cuál es y la guarda en su sitio.",
-   "Nóminas: al cargar el PDF se comprueban los descuentos, con tu IRPF y tus cotizaciones."
+   "Calendario: RM y RN van en azul, como la RI. RM pinta la mitad de abajo y RN la de arriba.",
+   "Reiniciar el mes: borra lo apuntado y lo deja como en el cuadrante. Está al final de la pantalla Mes y pide confirmación."
   ],
   "mejora": [
-   "Horas con compañeros: una sola cuenta por persona. Si te hacen un turno, debes 12 h; si le haces 4, quedan 8.",
-   "Nóminas y Cuentas se abren mucho más rápido, y lo apuntado va plegado por meses.",
-   "Calendario: las horas extra dicen si son festivas o normales, por ejemplo +14 HF o +4 HN; los retenes por horas salen como +4 R o +6 RI, y ya no sale la leyenda de los colores.",
-   "Mes, Mi PCI y Ajustes, con cada cosa en su sitio y menos texto.",
-   "Nóminas: avisa si te han pagado con la tabla de 2025, y el neto se calcula igual que en la nómina.",
-   "Pagas extra: te dice cuántos días te han descontado, y en la de Navidad cuentan las bajas de todo el año."
+   "Calendario: pulsa el nombre del mes para elegir cuál quieres ver.",
+   "Calendario: todos los días tienen el mismo tamaño.",
+   "Estimación de la nómina: primero lo que te llega al banco y después el bruto, con los descuentos de tu última nómina cargada. En el mes, las extras y los retenes también dicen su neto.",
+   "Horas del mes y del año: las oficinas, O y RO, van juntas en una sola línea.",
+   "Widget: con el tema Bomberos, el fondo es de fibra de carbono.",
+   "Privacidad: nadie ve tus horas, tus nóminas ni tus notas. Con tus siglas, al administrador solo le llega qué versión de la app tienes, para poder avisarte si te falta una actualización y que todo te funcione mejor."
   ],
-  "corr": [
-   "Nóminas: un mes podía salir como Normalizada sin tener cargada la nómina siguiente. Ya solo sale cuando de verdad está arreglado.",
-   "Nóminas: algunas pagas extra se guardaban como la nómina del mes. Ahora van a su sitio, también las que ya tenías.",
-   "Nóminas: las horas festivas ya no se confunden con los festivos de Navidad, ni la activación con el retén. Lo que te pagan y no tienes apuntado ya no sale como cobrado de más."
-  ]
+  "corr": []
  }
 }
